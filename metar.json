@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "source": "global.amo.go.kr",
+  "intervalMin": 5,
+  "updatedAt": "2027-01-02T11:03:19Z",
+  "stations": {
+    "RKTL": {
+      "raw": "METAR RKTL 021100Z AUTO 34003KT 270V050 CAVOK M04/M16 Q1022",
+      "kind": "METAR",
+      "obsTimeZ": "021100Z",
+      "source": "amo",
+      "fetchedAt": "2027-01-02T11:03:19Z",
+      "stale": false
+    },
+    "RKPU": {
+      "raw": "METAR RKPU 021100Z 34010KT 9999 FEW030 M02/M15 Q1024 NOSIG",
+      "kind": "METAR",
+      "obsTimeZ": "021100Z",
+      "source": "amo",
+      "fetchedAt": "2027-01-02T11:03:19Z",
+      "stale": false
+    },
+    "RKNY": {
+      "raw": "METAR RKNY 021100Z AUTO 28013KT 250V310 9999 NCD M05/M20 Q1021",
+      "kind": "METAR",
+      "obsTimeZ": "021100Z",
+      "source": "amo",
+      "fetchedAt": "2027-01-02T11:03:19Z",
+      "stale": false
+    },
+    "RKJY": {
+      "raw": "METAR RKJY 021100Z AUTO 31010KT 290V350 9999 ///037/// M01/M09 Q1026",
+      "kind": "METAR",
+      "obsTimeZ": "021100Z",
+      "source": "amo",
+      "fetchedAt": "2027-01-02T11:03:19Z",
+      "stale": false
+    }
+  }
+}
